@@ -1,0 +1,7 @@
+# Lecture Slides
+
+Slides from Cyrill Stachniss [are here](https://www.cs.columbia.edu/~allen/F19/NOTES/slam_pka.pdf)
+
+# SLAM for Dummies 
+
+Textbook with basic [introduction to SLAM](https://dspace.mit.edu/bitstream/handle/1721.1/119149/16-412j-spring-2005/contents/projects/1aslam_blas_repo.pdf)
