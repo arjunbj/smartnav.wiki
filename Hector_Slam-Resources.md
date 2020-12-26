@@ -6,3 +6,6 @@ Slides from the Hector Slam authors [are here](https://www.sim.informatik.tu-dar
 
 Link to one of the Hector Slam [paper](https://www.sim.informatik.tu-darmstadt.de/publ/download/2011_SSRR_KohlbrecherMeyerStrykKlingauf_Flexible_SLAM_System.pdf)
 
+# Code tutorials
+
+1. Ardupilot with Hectorslam : https://ardupilot.org/dev/docs/ros-slam.html
