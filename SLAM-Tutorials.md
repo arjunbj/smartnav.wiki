@@ -5,3 +5,7 @@ Slides from Cyrill Stachniss [are here](https://www.cs.columbia.edu/~allen/F19/N
 # SLAM for Dummies 
 
 Textbook with basic [introduction to SLAM](https://dspace.mit.edu/bitstream/handle/1721.1/119149/16-412j-spring-2005/contents/projects/1aslam_blas_repo.pdf)
+
+# ROS Navigation and Mapping 
+
+Tutorial [Videos](https://www.youtube.com/watch?v=5nZc5iSr5is)
