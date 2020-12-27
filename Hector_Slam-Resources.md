@@ -9,3 +9,5 @@ Link to one of the Hector Slam [paper](https://www.sim.informatik.tu-darmstadt.d
 # Code tutorials
 
 1. Ardupilot with Hectorslam : https://ardupilot.org/dev/docs/ros-slam.html
+2. Gazebo models and tools : https://github.com/tu-darmstadt-ros-pkg/hector_gazebo, https://github.com/tu-darmstadt-ros-pkg/hector_models
+3. Path planning and navigation packages: https://github.com/tu-darmstadt-ros-pkg/hector_navigation 
