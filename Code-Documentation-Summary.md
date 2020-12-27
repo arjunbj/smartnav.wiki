@@ -23,3 +23,8 @@ Arguments for launch:
 Subscribers:  
 Publishers:  
 Remarks/Notes:  
+
+  
+# gazebo_models
+This package contains all the gazebo models required to run smartnav in simulation. 
+## 1.< to be filled by Irfan>
