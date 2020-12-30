@@ -11,5 +11,7 @@ Textbook with basic [introduction to SLAM](https://dspace.mit.edu/bitstream/hand
 Tutorial [Videos](https://www.youtube.com/watch?v=5nZc5iSr5is)
 
 # Other SLAM resources
-List of SLAM repos and libraries: https://github.com/tzutalin/awesome-visual-slam
-More comprehensive list of SLAM methods: https://youjiexia.github.io/Awesome-SLAM/#monocular-visual-inertial-slam
+List of SLAM repos and libraries: https://github.com/tzutalin/awesome-visual-slam  
+More comprehensive list of SLAM methods:  
+- https://youjiexia.github.io/Awesome-SLAM/#monocular-visual-inertial-slam  
+- https://github.com/YoujieXia/Awesome-SLAM-Papers  
