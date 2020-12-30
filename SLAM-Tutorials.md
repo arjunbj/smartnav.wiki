@@ -17,5 +17,7 @@ List of SLAM repos and libraries: https://github.com/tzutalin/awesome-visual-sla
 More comprehensive list of SLAM methods:  
 - https://youjiexia.github.io/Awesome-SLAM/#monocular-visual-inertial-slam  
 - https://github.com/YoujieXia/Awesome-SLAM-Papers   
-- http://rpg.ifi.uzh.ch/docs/ICRA18_Delmerico.pdf _**[ Very detailed comparison paper ]**_   
+- http://rpg.ifi.uzh.ch/docs/ICRA18_Delmerico.pdf _**[ Very detailed comparison paper ]**_     
+- https://arxiv.org/pdf/2007.11898.pdf _**[ORBSLAM 3 paper with comparison of other slams]**_
+
 
