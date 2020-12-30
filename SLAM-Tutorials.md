@@ -9,3 +9,6 @@ Textbook with basic [introduction to SLAM](https://dspace.mit.edu/bitstream/hand
 # ROS Navigation and Mapping 
 
 Tutorial [Videos](https://www.youtube.com/watch?v=5nZc5iSr5is)
+
+# Other SLAM resources
+List of SLAM repos and libraries: https://github.com/tzutalin/awesome-visual-slam
