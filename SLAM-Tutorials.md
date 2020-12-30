@@ -15,3 +15,4 @@ List of SLAM repos and libraries: https://github.com/tzutalin/awesome-visual-sla
 More comprehensive list of SLAM methods:  
 - https://youjiexia.github.io/Awesome-SLAM/#monocular-visual-inertial-slam  
 - https://github.com/YoujieXia/Awesome-SLAM-Papers  
+- http://rpg.ifi.uzh.ch/docs/ICRA18_Delmerico.pdf  
