@@ -5,10 +5,13 @@ This is a local copy of hector_slam repo to enable code modifications and change
 
 ## 1. hector_slam
 This is a meta package. It hold the `package.xml` that specifies the packages to compile when catkin is used to build the entire hector_slam library
+
+In order to get a sense of how hector_slam works, one can use the `tutorial.launch` within the hector_slam_launch metapackage along with a simulation or bagfile. The launch files spawns nodes `hector_mapping`, `hector_geotiff` and `hector_trajectory_server`
   
 ## 2. hector_mapping
-Function:  `HectorMappingRos.cpp/h and main.cpp`
-Arguments for launch:   
+Function:  `HectorMappingRos.cpp/h` and `main.cpp`
+
+Arguments for launch: A lot of parameters important to mapping like coordinate frames , which messages to publish, important topic names are specified here. For a full list of options check `HectorMappingRos.cpp`. A sample set of parameters for simulation are set in `mapping_default.launch` within this package   
 Subscribers:  
 Publishers:  
 Remarks/Notes:  This is the main function that does the mapping within hector slam
