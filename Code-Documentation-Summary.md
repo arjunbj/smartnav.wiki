@@ -12,9 +12,9 @@ In order to get a sense of how hector_slam works, one can use the `tutorial.laun
 Function:  `HectorMappingRos.cpp/h` and `main.cpp`
 
 Arguments for launch: A lot of parameters important to mapping like coordinate frames , which messages to publish, important topic names are specified here. For a full list of options check `HectorMappingRos.cpp`. A sample set of parameters for simulation are set in `mapping_default.launch` within this package   
-Subscribers:  
-Publishers:  
-Remarks/Notes:  This is the main function that does the mapping within hector slam
+Subscribers:  `\scan` (for laser scan , topic name can be set in launch file) and `\tf` (needs at minimum a transformation between robot and laser frame)
+Publishers: `\slam_out_pose`, `\slam_cloud`, `\pose_update` , `scanmatch_odom` ,`\map`
+Remarks/Notes:  This is the main function that does the mapping within hector slam. Looking into this function gives an idea of the some of the important pieces of hector_slam algorithm
   
 ## 3. hector_geotiff
 Function:  
