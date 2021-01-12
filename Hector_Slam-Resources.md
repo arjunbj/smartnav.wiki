@@ -12,3 +12,4 @@ Link to one of the Hector Slam [paper](https://www.sim.informatik.tu-darmstadt.d
 2. Gazebo models and tools : https://github.com/tu-darmstadt-ros-pkg/hector_gazebo, https://github.com/tu-darmstadt-ros-pkg/hector_models
 3. Path planning and navigation packages: https://github.com/tu-darmstadt-ros-pkg/hector_navigation   
 4. Hector slam lecture: https://www.youtube.com/watch?v=44wwTIJqG_I  
+5. Scan Matching via ICP https://www.youtube.com/watch?v=6qVZvKIkJMo&ab_channel=JangseobKim
